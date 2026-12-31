@@ -23,7 +23,22 @@ V2 公开榜得分为 **0.71**，较 V1 的 0.70 提高 **0.01**。登记组和�
 
 本地结果取自 V1 笔记本，仅覆盖登记研究，采用 6 次五折验证。公开榜使用隐藏测试数据，两项分数不能直接相减来估计模型提升。私榜成绩尚未公布。
 
+## Repository guide · 仓库说明
+
+| 文件 | 内容 |
+| --- | --- |
+| [实验日志](reports/submissions.md) | V1 与 V2 的特征、训练、融合公式和验证范围 |
+| [融合参数](artifacts/final_weights.json) | 两个版本的顶层权重及试验组校正参数 |
+| [实验结果](artifacts/experiment_results.json) | 提交链接、状态、本地验证和公开榜成绩。未报告的数值记为 `null` |
+| [依赖](requirements.txt) | 两版直接导入的第三方 Python 包 |
+
+The notebooks are self-contained. The JSON files document the experiments and are not required at runtime.
+
+两版 Notebook 可独立运行，JSON 用于查阅记录。权重文件记录融合系数，不包含训练后的模型参数。仓库未提供逐折成绩、训练后特征清单或患者数据。
+
 ## Reproduction · 复现与记录
+
+For local Python environments, run `python -m pip install -r requirements.txt` before opening a notebook. The dependency list is unpinned because the exact competition environment was not exported.
 
 Attach the official competition data once, disable internet access and run all cells on CPU. Select `submission.csv` from the saved version for Kaggle’s hidden test run.
 
@@ -33,4 +48,6 @@ Attach the official competition data once, disable internet access and run all c
 
 ## Attribution · 来源
 
-The notebook includes upstream credits, modification notes and license texts.
+See [NOTICE.md](NOTICE.md) for upstream authors and modifications and [LICENSE](LICENSE) for the MIT and Apache 2.0 license texts.
+
+上游署名和改编说明已集中到 [NOTICE.md](NOTICE.md)。各组件沿用其适用许可。
