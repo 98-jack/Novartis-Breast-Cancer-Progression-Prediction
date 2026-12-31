@@ -17,7 +17,7 @@ This Kaggle project estimates breast cancer progression risk using clinical reco
 | 版本 | 日期（北京时间） | 方案 | 本地 OOF C-index | Public Score | 状态 |
 | --- | --- | --- | ---: | ---: | --- |
 | [V1](kaggle/Novartis_V1.ipynb) | 2027-01-01 | 四模型固定权重融合 | 0.65747 | **0.70** | [成功](https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391092759) |
-| [V2](kaggle/Novartis_V2.ipynb) | 2027-01-01 | Day 99 分研究来源融合 | 未报告 | **0.71** | [成功](https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391106362) |
+| [V2](kaggle/Novartis_V2.ipynb) | 2027-01-01 | Day 99 分研究来源融合 | 0.65799 | **0.71** | [成功](https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391106362) |
 
 V2 公开榜得分为 **0.71**，较 V1 的 0.70 提高 **0.01**。登记组和临床试验组分别采用不同权重，试验组另加有界校正。训练集未提供临床试验组标签。
 
