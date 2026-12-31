@@ -6,7 +6,7 @@
 
 **Succeeded · Public Score 0.70**。首次提交，尚无前一版可比较。私榜未公布。
 
-- [原始 Notebook](../kaggle/Novartis_V1.ipynb) · [实际提交的 Version 1](https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391092759)
+- [V1 代码](../kaggle/Novartis_V1.ipynb) · [实际提交的 Version 1](https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391092759)
 - Kaggle 描述为 `Novartis V1 | First test | Four-model fixed-weight ensemble`。
 - 目标为验证从特征构建到隐藏集预测的完整流程，建立后续迭代的对照。
 
@@ -23,7 +23,7 @@
 
 ### 运行与验证
 
-1. 在 Kaggle 挂载官方数据，使用 CPU，关闭互联网。实际提交时将原笔记本各代码单元按顺序合并，Markdown 转为 Python 注释。仓库保留分单元形式及许可文本。
+1. 在 Kaggle 挂载官方数据，使用 CPU，关闭互联网。实际提交时将原笔记本各代码单元按顺序合并，Markdown 转为 Python 注释。GitHub 保留分单元的执行代码。说明文字集中在 Markdown 文档中。
 2. 通过 Save & Run All 保存 Version 1。根据当前测试集生成 `submission.csv` 并校验行数、编号和预测值。
 3. 选择该版本和输出文件提交。平台在隐藏集重新运行，提交页显示成功，公开榜为 **0.70**。
 
@@ -59,4 +59,4 @@ V1 已按研究来源分别排序。V2 进一步为登记研究与临床试验�
 
 附件未提供可核验的 V2 整体 OOF 分数。训练集缺少临床试验组标签，无法独立验证这一分支。多项改动同时上线，公开榜变化无法归因于某一项。后续可固定分折，依次比较加入近邻特征和调整融合权重的效果。
 
-Kaggle 使用 CPU、关闭网络，挂载官方数据并导出 `submission.csv`。GitHub 保留分单元结构，统一了 V2 标识和相关函数名。提交快照的模型公式与权重未改动。Day 99 改编来源和许可见笔记本末尾。
+Kaggle 使用 CPU、关闭网络，挂载官方数据并导出 `submission.csv`。GitHub 保留分单元结构，统一了 V2 标识和相关函数名。提交快照的模型公式与权重未改动。两版的改编来源见 [NOTICE.md](../NOTICE.md)，许可原文见 [LICENSE](../LICENSE)。
