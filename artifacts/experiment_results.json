@@ -1,0 +1,24 @@
+[
+  {
+    "version": "V1",
+    "date_asia_shanghai": "2027-01-01",
+    "notebook": "kaggle/Novartis_V1.ipynb",
+    "kaggle_url": "https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391092759",
+    "status": "Succeeded",
+    "public_score": 0.7,
+    "change_from_v1": 0,
+    "private_score": null,
+    "reported_registry_oof_c_index": 0.65747
+  },
+  {
+    "version": "V2",
+    "date_asia_shanghai": "2027-01-01",
+    "notebook": "kaggle/Novartis_V2.ipynb",
+    "kaggle_url": "https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391106362",
+    "status": "Succeeded",
+    "public_score": 0.71,
+    "change_from_v1": 0.01,
+    "private_score": null,
+    "reported_registry_oof_c_index": null
+  }
+]
