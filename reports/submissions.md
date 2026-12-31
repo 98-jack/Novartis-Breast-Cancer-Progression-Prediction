@@ -39,7 +39,7 @@
 
 [Notebook](../kaggle/Novartis_V2.ipynb) · [Kaggle Version 2](https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391106362)
 
-本次提交以 V1 的公开榜成绩 0.70 为比较基线。最新评分见[首页成绩表](../README.md)。
+**Succeeded · Public Score 0.71**。相比 V1 的 0.70 提高 **0.01**，私榜尚未公布。
 
 ### 相比 V1 的调整
 
