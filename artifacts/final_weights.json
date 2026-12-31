@@ -1,0 +1,31 @@
+{
+  "V1": {
+    "both": {
+      "quadratic_kernel": 0.5,
+      "clinical": 0.35,
+      "clinical_measurements": 0.1,
+      "multiscale_survival": 0.05
+    }
+  },
+  "V2": {
+    "registry": {
+      "quadratic_kernel_forest50": 0.55,
+      "clinical": 0.2,
+      "time_panel": 0.25
+    },
+    "trial": {
+      "base": {
+        "quadratic_kernel_forest50": 0.6,
+        "clinical": 0.25,
+        "time_panel": 0.15
+      },
+      "day99_adjustment": {
+        "formula": "base + share * clip(day99 - base, -limit, limit)",
+        "share": 0.25,
+        "limit": 0.6,
+        "max_abs_change": 0.15,
+        "scale": "normal_score"
+      }
+    }
+  }
+}
