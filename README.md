@@ -28,6 +28,4 @@ Attach the official competition data once, disable internet access and run all c
 
 ## Attribution · 来源
 
-V1 adapts code from Zikuan Qi’s repository. The notebook includes upstream credits, modification notes and license texts.
-
-V1 笔记本末尾保留各上游来源、修改说明及 MIT 和 Apache 2.0 许可文本。
+The notebook includes upstream credits, modification notes and license texts.
