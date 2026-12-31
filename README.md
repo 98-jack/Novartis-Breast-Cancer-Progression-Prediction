@@ -30,4 +30,4 @@ Attach the official competition data once, disable internet access and run all c
 
 V1 adapts code from Zikuan Qi’s repository. The notebook includes upstream credits, modification notes and license texts.
 
-参考 [Zikuan Qi 的项目](https://github.com/zikuanqi/Novartis-Breast-Cancer-Progression-Prediction/tree/6d94f2cadeb3c302759b5a2e7fe7aacd8ce56f2f) 的目录组织和建模实现。V1 笔记本末尾保留各上游来源、修改说明及 MIT 和 Apache 2.0 许可文本。
+V1 笔记本末尾保留各上游来源、修改说明及 MIT 和 Apache 2.0 许可文本。
