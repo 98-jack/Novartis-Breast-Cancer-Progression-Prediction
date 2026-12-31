@@ -12,9 +12,14 @@ This Kaggle project estimates breast cancer progression risk using clinical reco
 
 [V1 notebook](kaggle/Novartis_V1.ipynb) combines a pairwise ranker (50%) with three CatBoost models (35%, 10%, 5%). Its public score was **0.70**. The reported local C-index covers the registry cohort only.
 
+[V2 notebook](kaggle/Novartis_V2.ipynb) adds a cross-fitted neighbor feature and separate blending rules for registry and trial patients. [V1 → V2 · 逐项对比](reports/submissions.md)
+
 | 版本 | 日期（北京时间） | 方案 | 本地 OOF C-index | Public Score | 状态 |
 | --- | --- | --- | ---: | ---: | --- |
 | [V1](kaggle/Novartis_V1.ipynb) | 2027-01-01 | 四模型固定权重融合 | 0.65747 | **0.70** | [成功](https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391092759) |
+| [V2](kaggle/Novartis_V2.ipynb) | 2027-01-01 | Day 99 分研究来源融合 | 未报告 | **0.71** | [成功](https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391106362) |
+
+V2 公开榜得分为 **0.71**，较 V1 的 0.70 提高 **0.01**。登记组和临床试验组分别采用不同权重，试验组另加有界校正。训练集未提供临床试验组标签。
 
 本地结果取自 V1 笔记本，仅覆盖登记研究，采用 6 次五折验证。公开榜使用隐藏测试数据，两项分数不能直接相减来估计模型提升。私榜成绩尚未公布。
 
