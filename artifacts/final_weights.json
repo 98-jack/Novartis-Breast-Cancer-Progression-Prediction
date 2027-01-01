@@ -27,5 +27,12 @@
         "scale": "normal_score"
       }
     }
+  },
+  "V3": {
+    "both": {
+      "quadratic_kernel_forest50": 0.57,
+      "clinical": 0.38,
+      "follow_up_magnitude_ridge_cox": 0.05
+    }
   }
 }
