@@ -60,3 +60,13 @@ V1 已按研究来源分别排序。V2 进一步为登记研究与临床试验�
 附件未提供可核验的 V2 整体 OOF 分数。训练集缺少临床试验组标签，无法独立验证这一分支。多项改动同时上线，公开榜变化无法归因于某一项。后续可固定分折，依次比较加入近邻特征和调整融合权重的效果。
 
 Kaggle 使用 CPU、关闭网络，挂载官方数据并导出 `submission.csv`。GitHub 保留分单元结构，统一了 V2 标识和相关函数名。提交快照的模型公式与权重未改动。两版的改编来源见 [NOTICE.md](../NOTICE.md)，许可原文见 [LICENSE](../LICENSE)。
+
+---
+
+## V3 · 2027-01-01（北京时间）· 临床随访动态
+
+[Notebook](../kaggle/Novartis_V3.ipynb) · [Kaggle Version 3](https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391453686) · **Public Score 0.70**，与 V1 持平，较 V2 下降 0.01。
+
+V3 去掉 V2 的 Day 99 多层融合和试验组单独校正。两组均按近邻核排序 57%、临床多时间点分类 38%、随访动态岭惩罚 Cox 5% 融合，再分别计算组内风险百分位。新增分支按实际随访间隔计算生命体征、ECOG、心电和问卷指标的变化速度与加速度幅度，反映随访指标波动，不能直接解释为肿瘤大小变化。
+
+本次同时调整了特征和融合公式，无法单独判断动态特征的贡献。附件未报告 V3 整体 OOF 分数。近邻方法参考 [Women Alike](https://www.kaggle.com/code/aikhmelnytskyy/who-progresses-first-women-alike-five-views?scriptVersionId=390118280)，基础模型来源见 [NOTICE.md](../NOTICE.md)。
