@@ -12,12 +12,17 @@ This Kaggle project estimates breast cancer progression risk using clinical reco
 
 [V1 notebook](kaggle/Novartis_V1.ipynb) combines a pairwise ranker (50%) with three CatBoost models (35%, 10%, 5%). Its public score was **0.70**. The reported local C-index covers the registry cohort only.
 
-[V2 notebook](kaggle/Novartis_V2.ipynb) adds a cross-fitted neighbor feature and separate blending rules for registry and trial patients. [V1 → V2 · 逐项对比](reports/submissions.md)
+[V2 notebook](kaggle/Novartis_V2.ipynb) adds a cross-fitted neighbor feature and separate blending rules for registry and trial patients. 
+
+[V3 notebook](kaggle/Novartis_V3.ipynb) combines a kernel ranker (57%), a clinical classifier (38%) and a ridge Cox model of follow-up dynamics (5%) using the same weights across cohorts. [V1–V3 · 版本对比](reports/submissions.md)
 
 | 版本 | 日期（北京时间） | 方案 | 本地 OOF C-index | Public Score | 状态 |
 | --- | --- | --- | ---: | ---: | --- |
 | [V1](kaggle/Novartis_V1.ipynb) | 2027-01-01 | 四模型固定权重融合 | 0.65747 | **0.70** | [成功](https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391092759) |
 | [V2](kaggle/Novartis_V2.ipynb) | 2027-01-01 | Day 99 分研究来源融合 | 0.65799 | **0.71** | [成功](https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391106362) |
+| [V3](kaggle/Novartis_V3.ipynb) | 2027-01-01 | 临床随访动态与单层融合 | 未报告 | **0.70** | [成功](https://www.kaggle.com/code/jack1998li/novartis-v1?scriptVersionId=391453686) |
+
+V3 采用统一权重，加入随访变化幅度的岭惩罚 Cox 分支，按研究来源分别排名。公开榜为 **0.70**，较 V2 低 **0.01**。
 
 V2 公开榜得分为 **0.71**，较 V1 的 0.70 提高 **0.01**。登记组和临床试验组分别采用不同权重，试验组另加有界校正。训练集未提供临床试验组标签。
 
@@ -27,14 +32,14 @@ V2 公开榜得分为 **0.71**，较 V1 的 0.70 提高 **0.01**。登记组和�
 
 | 文件 | 内容 |
 | --- | --- |
-| [实验日志](reports/submissions.md) | V1 与 V2 的特征、训练、融合公式和验证范围 |
-| [融合参数](artifacts/final_weights.json) | 两个版本的顶层权重及试验组校正参数 |
+| [实验日志](reports/submissions.md) | V1–V3 的特征、训练、融合公式和验证范围 |
+| [融合参数](artifacts/final_weights.json) | 各版顶层权重及 V2 试验组校正参数 |
 | [实验结果](artifacts/experiment_results.json) | 提交链接、状态、本地验证和公开榜成绩。未报告的数值记为 `null` |
-| [依赖](requirements.txt) | 两版直接导入的第三方 Python 包 |
+| [依赖](requirements.txt) | 三版直接导入的第三方 Python 包 |
 
 The notebooks are self-contained. The JSON files document the experiments and are not required at runtime.
 
-两版 Notebook 可独立运行，JSON 用于查阅记录。权重文件记录融合系数，不包含训练后的模型参数。仓库未提供逐折成绩、训练后特征清单或患者数据。
+三版 Notebook 可独立运行，JSON 用于查阅记录。权重文件记录融合系数，不包含训练后的模型参数。仓库未提供逐折成绩、训练后特征清单或患者数据。
 
 ## Reproduction · 复现与记录
 
